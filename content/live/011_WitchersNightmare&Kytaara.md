@@ -22,8 +22,9 @@ ShowBreadCrumbs: false
 17.10.2026 | Einlass: 19:30 | Beginn: 20:30  
 
 **Bands**  
-[Kaputh](https://kaputthdoom.bandcamp.com/) &
-[Vett](https://www.backstagepro.de/vettt) &
+[Sunday of the Dead](https://www.backstagepro.de/sotd) &  
+[Kaputh](https://kaputthdoom.bandcamp.com/) &  
+[Vett](https://www.backstagepro.de/vettt) &  
 Kytaara  
 
 **Eintritt**    
